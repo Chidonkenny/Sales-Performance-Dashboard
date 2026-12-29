@@ -3,6 +3,8 @@
 
 An analysis of 2025 sales data in Power BI, covering revenue, units sold, product performance and customers. All money values are in Nigerian naira (₦).
 
+<img width="1144" height="644" alt="Dashboard" src="https://github.com/user-attachments/assets/b2fb0143-099d-4b11-a170-12a67c2e5d9d" />
+
 ## Questions answered
 
 1. How much revenue was generated, in total and by month and quarter?
@@ -111,6 +113,8 @@ sales-analysis-powerbi/
 1. Clone or download this repository.
 2. Open `report/Sales.pbix` in Power BI Desktop.
 3. Use the slicers to filter by product, currency or quarter.
+
+https://github.com/user-attachments/assets/50f71f92-4d68-4d93-b56f-93014806a7ca
 
 ## Author
 
