@@ -114,7 +114,7 @@ sales-analysis-powerbi/
 2. Open `report/Sales.pbix` in Power BI Desktop.
 3. Use the slicers to filter by product, currency or quarter.
 
-https://github.com/user-attachments/assets/50f71f92-4d68-4d93-b56f-93014806a7ca
+[https://github.com/user-attachments/assets/50f71f92-4d68-4d93-b56f-93014806a7ca]
 
 ## Author
 
